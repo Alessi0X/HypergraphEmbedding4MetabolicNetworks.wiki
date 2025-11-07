@@ -1,4 +1,4 @@
-# HypergraphEmbedding4MetabolicNetworks Wiki
+<!-- # HypergraphEmbedding4MetabolicNetworks Wiki -->
 
 Welcome to the comprehensive documentation for hypergraph embedding methods applied to metabolic networks!
 
