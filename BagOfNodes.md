@@ -1,5 +1,5 @@
-# Bag of Nodes
-
+<!-- # Bag of Nodes -->
+<!--  -->
 The Bag of Nodes approach creates vector representations of metabolic hypergraphs based on node-level features and centrality measures.
 
 ## Overview
