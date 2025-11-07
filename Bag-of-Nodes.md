@@ -14,27 +14,22 @@ This family of methods focuses on the nodes (metabolic compounds) in the hypergr
 4. **Vector Creation**: Create organism vectors where each dimension represents a metabolic compound
 5. **Distance Calculation**: Compute Euclidean distances between organisms
 
-## Implementation
+## Usage
 
 ### Available Scripts
 
-#### Degree Centrality Embedding
-- **File**: `EmbeddingsAndKernels/BagOfNodes/DegreeCentralityEmbedding_refactor.py`
+The following node-based embedding implementations are available:
+
+- `DegreeCentralityEmbedding_refactor.py`
     - Computes degree centrality for each node in the clique projection
-
-#### Betweenness Centrality Embedding  
-- **File**: `EmbeddingsAndKernels/BagOfNodes/NodeBetweennessEmbedding_refactor.py`
+- `NodeBetweennessEmbedding_refactor.py`
     - Measures how often nodes appear on shortest paths between other nodes
-
-#### Node Degree Embedding
-- **File**: `EmbeddingsAndKernels/BagOfNodes/NodeDegreeEmbedding_refactor.py` 
+- `NodeDegreeEmbedding_refactor.py` 
     - Simple node degree counts in the original hypergraph
-
-#### PageRank Embedding
-- **File**: `EmbeddingsAndKernels/BagOfNodes/PageRankEmbedding_refactor.py`
+- `PageRankEmbedding_refactor.py`
     - Applies PageRank algorithm to identify important metabolic compounds
 
-### Usage
+### How to Run
 
 ```bash
 cd EmbeddingsAndKernels/BagOfNodes/

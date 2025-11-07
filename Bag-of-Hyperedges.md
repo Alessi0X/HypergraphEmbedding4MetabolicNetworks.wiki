@@ -13,12 +13,12 @@ This method treats each hypergraph as a "bag of hyperedges" - counting the occur
 3. **Vector Construction**: For each organism, create a vector where each dimension represents the count of a specific hyperedge
 4. **Distance Calculation**: Compute pairwise distances between organism vectors
 
-## Implementation
+## Usage
 
 ### Main Script
 - **File**: `EmbeddingsAndKernels/BagOfHyperedges/BoH_embedding_refactor.py`
 
-### Usage
+### How to Run
 
 ```bash
 cd EmbeddingsAndKernels/BagOfHyperedges/
