@@ -4,7 +4,7 @@ The Bag of Hyperedges (BoH) approach creates vector representations of metabolic
 
 ## Overview
 
-This method treats each hypergraph as a "bag of hyperedges" - counting the occurrence of each unique hyperedge across the metabolic network. The resulting vectors can be used for downstream analysis and comparison between different organisms[^1][^2].
+This method treats each hypergraph as a "bag of hyperedges" - counting the occurrence of each unique hyperedge across the metabolic network. The resulting vectors can be used for downstream analysis and comparison between different organisms [[1]](#references), [[2]](#references).
 
 ## Method Description
 
@@ -63,9 +63,9 @@ $$\text{Manhattan}(A,B) = \sum_{i} |A_i - B_i|$$
 
 ## References
 
-[^1] Martino, A., Giuliani, A., Todde, V., Bizzarri, M., & Rizzi, A. (2020). Metabolic networks classification and knowledge discovery by information granulation. _Computational Biology and Chemistry_, 84, 107187. DOI: [10.1016/j.compbiolchem.2019.107187](https://doi.org/10.1016/j.compbiolchem.2019.107187)
+[1] Martino, A., Giuliani, A., Todde, V., Bizzarri, M., & Rizzi, A. (2020). Metabolic networks classification and knowledge discovery by information granulation. _Computational Biology and Chemistry_, 84, 107187. DOI: [10.1016/j.compbiolchem.2019.107187](https://doi.org/10.1016/j.compbiolchem.2019.107187)
 
-[^2] Martino, A., Giuliani, A., & Rizzi, A. (2019). (Hyper) graph embedding and classification via simplicial complexes. _Algorithms_, 12(11), 223. DOI: [10.3390/a12110223](https://doi.org/10.3390/a12110223)
+[2] Martino, A., Giuliani, A., & Rizzi, A. (2019). (Hyper) graph embedding and classification via simplicial complexes. _Algorithms_, 12(11), 223. DOI: [10.3390/a12110223](https://doi.org/10.3390/a12110223)
 
 
 ## Jump to

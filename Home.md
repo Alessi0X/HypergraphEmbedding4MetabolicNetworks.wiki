@@ -9,15 +9,15 @@ This repository implements various embedding and kernel methods for comparing me
 ## Navigation
 
 ### Embedding Methods
-- **[Bag of Hyperedges](BagOfHyperedges.md)** - Vector representations based on hyperedge frequencies
-- **[Bag of Nodes](BagOfNodes.md)** - Node-based embedding methods including centrality measures
+- **[Bag of Hyperedges](BagOfHyperedges)** - Vector representations based on hyperedge frequencies
+- **[Bag of Nodes](BagOfNodes)** - Node-based embedding methods including centrality measures
 
 ### Kernel Methods
-- **[Hypergraph Kernels](Kernels.md)** - Distance and similarity measures for hypergraph comparison
+- **[Hypergraph Kernels](Kernels)** - Distance and similarity measures for hypergraph comparison
 
 ### Neural-based Embeddings
-- **[Autoencoders](Autoencoders.md)** - Neural autoencoder approaches for hypergraph representation learning
-- **[Graph2Vec](Graph2Vec.md)** - Neural embedding approach for graph-level representations
+- **[Autoencoders](Autoencoders)** - Neural autoencoder approaches for hypergraph representation learning
+- **[Graph2Vec](Graph2Vec)** - Neural embedding approach for graph-level representations
 
 
 ## Quick Start

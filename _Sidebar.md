@@ -1,17 +1,17 @@
 ### Navigation
 
-**[Home](Home.md)**
+**[Home](Home)**
 
 **Embedding Methods**
-* [Bag of Hyperedges](BagOfHyperedges.md)
-* [Bag of Nodes](BagOfNodes.md)  
+* [Bag of Hyperedges](BagOfHyperedges)
+* [Bag of Nodes](BagOfNodes)  
 
 **Kernel Methods**
 * [Kernels](Kernels.md)
 
 **Neural-based Embeddings**
-* [Autoencoders](Autoencoders.md)
-* [Graph2Vec](Graph2Vec.md)
+* [Autoencoders](Autoencoders)
+* [Graph2Vec](Graph2Vec)
 
 ---
 
