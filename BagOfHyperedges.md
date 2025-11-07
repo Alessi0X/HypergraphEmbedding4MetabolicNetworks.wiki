@@ -41,7 +41,7 @@ python BoH_embedding_refactor.py
 - **Manhattan Distance**: `../../data/distances/BagOfHyperedgesManhattan.pkl`
 - **Organism Labels**: `../../data/distances/ORG_BagOfHyperedges*.pkl`
 
-Please note: the output folders, if not already present, will be created by the script.
+Note: the output subfolders (`embeddings` and `distances`), if not already present, will be created by the script.
 
 ## Details
 
@@ -55,11 +55,11 @@ Please note: the output folders, if not already present, will be created by the 
 
 #### Jaccard Distance
 Measures dissimilarity between sets of hyperedges:
-$$\text{Jaccard}(A,B) = 1 - \frac{|A \cap B|}{|A \cup B|}$$
+$\text{Jaccard}(A,B) = 1 - \frac{|A \cap B|}{|A \cup B|}$
 
 #### Manhattan Distance
 L1 distance between hyperedge count vectors:
-$$\text{Manhattan}(A,B) = \sum_{i} |A_i - B_i|$$
+$\text{Manhattan}(A,B) = \sum_{i} |A_i - B_i|$
 
 ## References
 
