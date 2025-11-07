@@ -63,9 +63,9 @@ Note: the output subfolders (`embeddings` and `distances`), if not already prese
 ## Details
 
 ### Description of the output files:
-- **CSV files**: Each row corresponds to an organism and each column to a unique metabolic compound. The values represent the centrality scores or counts for each compound in the organism's metabolic network;
-- **Distance PKL files**: NumPy arrays containing pairwise Euclidean distances between organism vectors;
-- **ORG_* PKL files**: Files containing organism labels corresponding to the rows/columns in the distance matrices.
+- `Node*.csv` files: Each row corresponds to an organism and each column to a unique metabolic compound. The values represent the centrality scores or counts for each compound in the organism's metabolic network;
+- `*Distance.pkl` files: NumPy arrays containing pairwise Euclidean distances between organism vectors;
+- `ORG_*Distance.pkl` files: Files containing organism labels corresponding to the rows/columns in the distance matrices.
 
 ### Centrality Measures
 
@@ -114,6 +114,8 @@ Scripts that rely on clique projections, notably:
 exploit parallel processing to speed up computations on large datasets. Each thread is designed to read an hypergraph, perform the clique projection, and compute the required centrality measures independently.
 
 The end user can specify the number of threads to use when running the scripts by changing the `num_cores` variable in each script. By default, it is set to utilize all available CPU cores.
+
+`NodeDegreeEmbedding_refactor.py` does not use parallel processing as it operates directly on the hypergraph structure without projections.
 
 ## Jump to
 
