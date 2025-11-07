@@ -18,12 +18,6 @@ This method treats each hypergraph as a "bag of hyperedges" - counting the occur
 ### Main Script
 - **File**: `EmbeddingsAndKernels/BagOfHyperedges/BoH_embedding_refactor.py`
 
-<!-- ### Key Features
-- Handles large vocabularies efficiently using sparse matrices
-- Supports multiple distance metrics (Jaccard, Manhattan)
-- Memory-optimized for large datasets
-- Progress tracking with tqdm -->
-
 ### Usage
 
 ```bash
@@ -55,11 +49,15 @@ Note: the output subfolders (`embeddings` and `distances`), if not already prese
 
 #### Jaccard Distance
 Measures dissimilarity between sets of hyperedges:
-$\text{Jaccard}(A,B) = 1 - \frac{|A \cap B|}{|A \cup B|}$
+```math
+    \text{Jaccard}(A,B) = 1 - \frac{|A \cap B|}{|A \cup B|}
+```
 
 #### Manhattan Distance
 L1 distance between hyperedge count vectors:
-$\text{Manhattan}(A,B) = \sum_{i} |A_i - B_i|$
+```math
+    \text{Manhattan}(A,B) = \sum_{i} |A_i - B_i|
+```
 
 ## References
 

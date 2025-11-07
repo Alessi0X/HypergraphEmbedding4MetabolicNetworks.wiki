@@ -63,7 +63,7 @@ python PageRankEmbedding_refactor.py
   - `../../data/distances/PageRankDistance.pkl`
 - **Organism Labels**: `../../data/distances/ORG_*Distance.pkl`
 
-Please note: the output folders, if not already present, will be created by the script.
+Note: the output subfolders (`embeddings` and `distances`), if not already present, will be created by the script.
 
 ## Details
 
@@ -76,21 +76,29 @@ Please note: the output folders, if not already present, will be created by the 
 
 #### Degree Centrality
 Measures the relative importance of nodes based on their connections:
-$DC(v) = \frac{\text{degree}(v)}{n-1}$
+```math
+    DC(v) = \frac{\text{degree}(v)}{n-1}
+```
 
 #### Betweenness Centrality  
 Measures how often a node lies on shortest paths between other nodes:
-$BC(v) = \sum_{s,t} \frac{\sigma(s,t|v)}{\sigma(s,t)}$
+```math
+    BC(v) = \sum_{s,t} \frac{\sigma(s,t|v)}{\sigma(s,t)}
+```
 where $\sigma(s,t)$ is the total number of shortest paths from node $s$ to node $t$, and $\sigma(s,t|v)$ is the number of those paths that pass through node $v$.
 
 #### PageRank
 Applies Google's PageRank algorithm to metabolic networks:
-$PR(v) = \frac{1-d}{N} + d \sum_{u \in M(v)} \frac{PR(u)}{\text{out\_degree}(u)}$
+```math
+    PR(v) = \frac{1-d}{N} + d \sum_{u \in M(v)} \frac{PR(u)}{\text{out\_degree}(u)}
+```
 where $d$ is the damping factor (typically set to 0.85), $N$ is the total number of nodes, and $M(v)$ is the set of nodes linking to node $v$.
 
 #### Euclidean Distance
 L2 distance between centrality vectors:
-$\text{Euclidean}(A,B) = \sqrt{\sum_{i} (A_i - B_i)^2}$
+```math
+    \text{Euclidean}(A,B) = \sqrt{\sum_{i} (A_i - B_i)^2}
+```
 
 ### Clique Projection
 
