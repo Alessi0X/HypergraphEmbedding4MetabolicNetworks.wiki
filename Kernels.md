@@ -9,7 +9,7 @@ Kernel methods define similarity functions that can be used directly for analysi
 ## Method Description
 
 1. **Data Preprocessing**: Load and preprocess metabolic pathway data for all organisms
-2. **Kernel-Specific Processing**: Apply method-specific transformations (histograms, sequences, stratification)  
+2. **Kernel-Specific Processing**: Apply method-specific transformations (histograms, stratification, etc...)  
 3. **Similarity Computation**: Calculate pairwise similarities using the kernel function
 4. **Distance Conversion**: Convert similarities to distances (typically: distance = 1 - similarity)
 5. **Matrix Storage**: Save symmetric distance matrices and organism labels
@@ -20,14 +20,14 @@ Kernel methods define similarity functions that can be used directly for analysi
 
 The following kernel implementations are available:
 
-- **`JaccardKernel_refactor.py`**
-    - Implements the Jaccard similarity kernel
-- **`HistogramKernel_refactor.py`**
-    - Implements the histogram-based kernel  
-- **`EditKernel_refactor.py`** 
-    - Implements the edit distance kernel
-- **`StratifiedEditKernel_refactor.py`**
-    - Implements the stratified edit distance kernel
+- `HistogramKernel_refactor.py`
+    - Implements the histogram cosine kernel (HCK)  
+- `JaccardKernel_refactor.py`
+    - Implements the Jaccard similarity kernel (JK)
+- `EditKernel_refactor.py`
+    - Implements the edit distance kernel (EK)
+- `StratifiedEditKernel_refactor.py`
+    - Implements the stratified edit distance kernel (SEK)
 
 
 ### How to Run
@@ -102,7 +102,7 @@ K_{strat}(G_i, G_j) = \frac{1}{|O|} \sum_{o \in O} \left(1 - \frac{2 \cdot d_{Le
 where $O$ is the set of hyperedge orders, and $S_i^o$ represents the sequence of hyperedges of order $o$ for organism $i$.
 
 
-### Parallel Processing
+### On Parallel Processing
 The following kernels:
 
 - Jaccard
@@ -114,6 +114,27 @@ rely on parallel processing to speed up computations on large datasets. Each thr
 The end user can specify the number of threads to use when running the scripts by changing the `num_cores` variable in each script. By default, it is set to utilize all available CPU cores.
 
 The Histogram kernel is fully vectorised and does not benefit from parallel processing.
+
+
+### On the Levenshtein Distance Computation
+For the Edit and Stratified Edit kernels, it is strongly recommended to compile the core script `levenshteinDistance.pyx` using Cython. This will significantly speed up the computation of the Levenshtein distances. To compile the script, create a file named `setup.py` with the following content:
+
+```python
+from distutils.core import setup
+from Cython.Build import cythonize
+setup(
+    ext_modules = cythonize("levenshteinDistance.pyx", annotate=True, compiler_directives={'language_level' : "3"})
+)
+```
+
+Then, run the following command in the terminal:
+
+```bash
+python setup.py build_ext --inplace
+```
+This will compile the `.pyx` script into a C/C++ file and then compiles the C/C++ file into an extension module (a `.so` or `.pyd` file on macOS/Linux and Windows, respectively) that can be imported in Python.
+
+If you do not compile the Cython code, just rename the file to `levenshteinDistance.py` and the scripts will still run using a pure Python implementation, but the computation will be significantly slower, especially for large datasets.
 
 ## References
 

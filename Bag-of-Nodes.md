@@ -104,7 +104,7 @@ cliquep = clique_projection(hnet, keep_isolated=False)
 ```
 where `hnet` is the input hypergraph object.
 
-### Parallel Processing
+### On Parallel Processing
 Scripts that rely on clique projections, notably:
 
 - `DegreeCentralityEmbedding_refactor.py`
