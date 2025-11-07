@@ -1,4 +1,4 @@
-# Bag of Hyperedges
+<!-- # Bag of Hyperedges -->
 
 The Bag of Hyperedges (BoH) approach creates vector representations of metabolic hypergraphs based on hyperedge frequency distributions.
 
@@ -68,8 +68,8 @@ L1 distance between hyperedge count vectors:
 
 ## Jump to
 
-- [Autoencoders](Autoencoders.md): Neural autoencoder approaches
-- [Bag of Nodes](BagOfNodes.md): Node-based embedding alternatives
-- [Kernels](Kernels.md): Additional similarity measures
-- [Graph2Vec](Graph2Vec.md): Neural embedding approaches
+- [Autoencoders](Autoencoders): Neural autoencoder approaches
+- [Bag of Nodes](Bag-of-Nodes): Node-based embedding alternatives
+- [Kernels](Kernels): Additional similarity measures
+- [Graph2Vec](Graph2Vec): Neural embedding approaches
 

@@ -3,11 +3,11 @@
 **[Home](Home)**
 
 **Embedding Methods**
-* [Bag of Hyperedges](BagOfHyperedges)
-* [Bag of Nodes](BagOfNodes)  
+* [Bag of Hyperedges](Bag-of-Hyperedges)
+* [Bag of Nodes](Bag-of-Nodes)  
 
 **Kernel Methods**
-* [Kernels](Kernels.md)
+* [Kernels](Kernels)
 
 **Neural-based Embeddings**
 * [Autoencoders](Autoencoders)

@@ -1,5 +1,5 @@
 <!-- # Bag of Nodes -->
-<!--  -->
+
 The Bag of Nodes approach creates vector representations of metabolic hypergraphs based on node-level features and centrality measures.
 
 ## Overview
@@ -122,7 +122,7 @@ The end user can specify the number of threads to use when running the scripts b
 
 ## Jump to
 
-- [Autoencoders](Autoencoders.md): Neural autoencoder approaches
-- [Bag of Hyperedges](BagOfHyperedges.md): Hyperedge-based alternatives
-- [Kernels](Kernels.md): Advanced similarity measures
-- [Graph2Vec](Graph2Vec.md): Neural embedding approaches
+- [Autoencoders](Autoencoders): Neural autoencoder approaches
+- [Bag of Hyperedges](Bag-of-Hyperedges): Hyperedge-based alternatives
+- [Kernels](Kernels): Advanced similarity measures
+- [Graph2Vec](Graph2Vec): Neural embedding approaches

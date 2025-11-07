@@ -9,8 +9,8 @@ This repository implements various embedding and kernel methods for comparing me
 ## Navigation
 
 ### Embedding Methods
-- **[Bag of Hyperedges](BagOfHyperedges)** - Vector representations based on hyperedge frequencies
-- **[Bag of Nodes](BagOfNodes)** - Node-based embedding methods including centrality measures
+- **[Bag of Hyperedges](Bag-of-Hyperedges)** - Vector representations based on hyperedge frequencies
+- **[Bag of Nodes](Bag-of-Nodes)** - Node-based embedding methods including centrality measures
 
 ### Kernel Methods
 - **[Hypergraph Kernels](Kernels)** - Distance and similarity measures for hypergraph comparison
