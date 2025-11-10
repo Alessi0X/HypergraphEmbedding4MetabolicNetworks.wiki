@@ -142,7 +142,7 @@ If you do not compile the Cython code, just rename the file to `levenshteinDista
 
 ## Jump to
 
-- [Autoencoders](Autoencoders): Neural autoencoder approaches
+- [Autoencoders](Autoencoders): Neural autoencoder approaches for hypergraph representation learning
 - [Bag of Nodes](Bag-of-Nodes): Node-based embedding methods
 - [Bag of Hyperedges](Bag-of-Hyperedges): Frequency-based embeddings  
-- [Graph2Vec](Graph2Vec): Neural embedding approaches
+- [Graph2Vec](Graph2Vec): Graph neural network embedding techniques

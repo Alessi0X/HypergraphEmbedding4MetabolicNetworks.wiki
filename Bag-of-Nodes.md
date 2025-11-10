@@ -119,7 +119,7 @@ The end user can specify the number of threads to use when running the scripts b
 
 ## Jump to
 
-- [Autoencoders](Autoencoders): Neural autoencoder approaches
+- [Autoencoders](Autoencoders): Neural autoencoder approaches for hypergraph representation learning
 - [Bag of Hyperedges](Bag-of-Hyperedges): Hyperedge-based alternatives
-- [Kernels](Kernels): Advanced similarity measures
-- [Graph2Vec](Graph2Vec): Neural embedding approaches
+- [Kernels](Kernels): Kernel-based similarity methods for hypergraphs
+- [Graph2Vec](Graph2Vec): Graph neural network embedding techniques
