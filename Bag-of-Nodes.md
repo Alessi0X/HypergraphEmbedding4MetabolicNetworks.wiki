@@ -113,7 +113,7 @@ Scripts that rely on clique projections, notably:
 
 exploit parallel processing to speed up computations on large datasets. Each thread is designed to read an hypergraph, perform the clique projection, and compute the required centrality measures independently.
 
-The end user can specify the number of threads to use when running the scripts by changing the `num_cores` variable in each script. By default, it is set to utilize all available CPU cores.
+The end user can specify the number of processes to use when running the scripts by changing the `num_cores` variable in each script. By default, it is set to utilize all available CPU cores. The scripts exploit plain multiprocessing to overcome Python's Global Interpreter Lock (GIL) limitations. However, this approach may lead to increased memory consumption as each process maintains its own copy of the data. An improvement might be to use shared memory to store the dataset, allowing all processes to access the same data without duplication.
 
 `NodeDegreeEmbedding_refactor.py` does not use parallel processing as it operates directly on the hypergraph structure without projections.
 

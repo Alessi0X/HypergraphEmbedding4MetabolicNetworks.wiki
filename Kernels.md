@@ -109,9 +109,9 @@ The following kernels:
 - Edit
 - Stratified Edit
 
-rely on parallel processing to speed up computations on large datasets. Each thread is designed to read an hypergraph, and evaluate the kernel function with respect to all other hypergraphs independently. Since all kernel functions are also symmetric, only the upper triangular portion of the distance matrix is computed, reducing computational load.
+rely on parallel processing to speed up computations on large datasets. Each process is designed to read an hypergraph, and evaluate the kernel function with respect to all other hypergraphs independently. Since all kernel functions are also symmetric, only the upper triangular portion of the distance matrix is computed, reducing computational load.
 
-The end user can specify the number of threads to use when running the scripts by changing the `num_cores` variable in each script. By default, it is set to utilize all available CPU cores.
+The end user can specify the number of processes to use when running the scripts by changing the `num_cores` variable in each script. By default, it is set to utilize all available CPU cores. The scripts exploit plain multiprocessing to overcome Python's Global Interpreter Lock (GIL) limitations. However, this approach may lead to increased memory consumption as each process maintains its own copy of the data. An improvement might be to use shared memory to store the dataset, allowing all processes to access the same data without duplication.
 
 The Histogram kernel is fully vectorised and does not benefit from parallel processing.
 
