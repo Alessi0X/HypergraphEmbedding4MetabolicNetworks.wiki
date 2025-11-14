@@ -80,7 +80,7 @@ where $H_i$ and $H_j$ are the sets of hyperedges for organisms $i$ and $j$.
 #### Histogram Kernel
 Compares organisms based on normalized hyperedge frequency vectors:
 ```math
-K_{hist}(G_i, G_j) = \frac{\mathbf{h_i} \cdot \mathbf{h_j}}{||\mathbf{h_i}|| \cdot ||\mathbf{h_j}||}
+K_{hist}(G_i, G_j) = \frac{\mathbf{h_i} \cdot \mathbf{h_j}}{\lVert \mathbf{h_i} \rVert \cdot \lVert \mathbf{h_j} \rVert}
 ```
 
 where $\mathbf{h_i}$ and $\mathbf{h_j}$ are the normalized frequency histograms of hyperedges.
