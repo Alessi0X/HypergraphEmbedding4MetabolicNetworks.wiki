@@ -50,13 +50,13 @@ Note: the output subfolders (`embeddings` and `distances`), if not already prese
 #### Jaccard Distance
 Measures dissimilarity between sets of hyperedges:
 ```math
-    \text{Jaccard}(A,B) = 1 - \frac{|A \cap B|}{|A \cup B|}
+    \text{Jaccard}(A,B) = 1 - \frac{\lvert A \cap B \rvert}{\lvert A \cup B \rvert}
 ```
 
 #### Manhattan Distance
 L1 distance between hyperedge count vectors:
 ```math
-    \text{Manhattan}(A,B) = \sum_{i} |A_i - B_i|
+    \text{Manhattan}(A,B) = \sum_{i} \lvert A_i - B_i \rvert
 ```
 
 ## References

@@ -72,7 +72,7 @@ Note: the output subfolders (`distances`), if not already present, will be creat
 #### Jaccard Kernel
 Measures similarity based on intersection over union of hyperedge sets:
 ```math
-J(G_i, G_j) = \frac{|H_i \cap H_j|}{|H_i \cup H_j|}
+J(G_i, G_j) = \frac{\lvert H_i \cap H_j \rvert}{\lvert H_i \cup H_j \rvert}
 ```
 
 where $H_i$ and $H_j$ are the sets of hyperedges for organisms $i$ and $j$.
@@ -88,7 +88,7 @@ where $\mathbf{h_i}$ and $\mathbf{h_j}$ are the normalized frequency histograms 
 #### Edit Kernel
 Based on normalized Levenshtein distance between hyperedge sequences:
 ```math
-K_{edit}(G_i, G_j) = 1 - \frac{2 \cdot d_{Lev}(S_i, S_j)}{|S_i| + |S_j| + d_{Lev}(S_i, S_j)}
+K_{edit}(G_i, G_j) = 1 - \frac{2 \cdot d_{Lev}(S_i, S_j)}{\lvert S_i \rvert + \lvert S_j \rvert + d_{Lev}(S_i, S_j)}
 ```
 
 where $d_{Lev}(S_i, S_j)$ is the Levenshtein distance between sequences $S_i$ and $S_j$, and $|S_i|$ denotes sequence length.
@@ -96,7 +96,7 @@ where $d_{Lev}(S_i, S_j)$ is the Levenshtein distance between sequences $S_i$ an
 #### Stratified Edit Kernel
 Computes edit distance separately for each hyperedge order (complexity level):
 ```math
-K_{strat}(G_i, G_j) = \frac{1}{|O|} \sum_{o \in O} \left(1 - \frac{2 \cdot d_{Lev}(S_i^o, S_j^o)}{|S_i^o| + |S_j^o| + d_{Lev}(S_i^o, S_j^o)}\right)
+K_{strat}(G_i, G_j) = \frac{1}{\lvert O \rvert} \sum_{o \in O} \left(1 - \frac{2 \cdot d_{Lev}(S_i^o, S_j^o)}{\lvert S_i^o \rvert + \lvert S_j^o \rvert + d_{Lev}(S_i^o, S_j^o)}\right)
 ```
 
 where $O$ is the set of hyperedge orders, and $S_i^o$ represents the sequence of hyperedges of order $o$ for organism $i$.
