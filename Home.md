@@ -52,7 +52,7 @@ If you use this code in your research, please cite our paper:
 	year = {2025},
 	doi = {10.1101/2025.07.10.663860},
 	publisher = {Cold Spring Harbor Laboratory},
-	URL = {https://www.biorxiv.org/content/early/2025/07/15/2025.07.10.663860},
+	URL = {https://www.biorxiv.org/content/10.1101/2025.07.10.663860v3},
 	journal = {bioRxiv}
 }
 ```
